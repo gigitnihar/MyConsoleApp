@@ -1,0 +1,14 @@
+/Users/nihar/MyConsoleApp/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp
+/Users/nihar/MyConsoleApp/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.deps.json
+/Users/nihar/MyConsoleApp/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.runtimeconfig.json
+/Users/nihar/MyConsoleApp/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.dll
+/Users/nihar/MyConsoleApp/MyConsoleApp/bin/Debug/net9.0/MyConsoleApp.pdb
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.AssemblyInfoInputs.cache
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.AssemblyInfo.cs
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.csproj.CoreCompileInputs.cache
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.dll
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/refint/MyConsoleApp.dll
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.pdb
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/MyConsoleApp.genruntimeconfig.cache
+/Users/nihar/MyConsoleApp/MyConsoleApp/obj/Debug/net9.0/ref/MyConsoleApp.dll
